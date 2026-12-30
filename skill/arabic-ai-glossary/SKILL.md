@@ -1,9 +1,9 @@
 ---
-name: arabic-ai-terms
+name: arabic-ai-glossary
 description: Use the Arabic names for AI and data terms from SDAIA's published Data & AI Glossary (1,440 terms) whenever writing, translating, summarizing or reviewing Arabic content about AI, data or machine learning — posts, scripts, slides, articles, captions.
 ---
 
-# Arabic AI terms (from SDAIA's glossary)
+# Arabic AI Glossary
 
 This skill keeps Arabic AI content consistent with the **Data & AI Glossary (معجم البيانات والذكاء الاصطناعي)** published by the Saudi Data & AI Authority (SDAIA). It ships the glossary as `glossary.csv` (1,440 entries: English term, abbreviation, Arabic term, English and Arabic definitions, cross-references, alternative names, page number) and a lookup script.
 

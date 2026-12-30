@@ -12,6 +12,8 @@ import csv, os, re, sys, argparse
 
 HERE = os.path.dirname(os.path.abspath(__file__))
 DATA = os.path.join(HERE, '..', 'glossary.csv')
+if not os.path.exists(DATA):  # inside the GitHub repo, the glossary lives in data/
+    DATA = os.path.join(HERE, '..', '..', '..', 'data', 'glossary.csv')
 
 
 def norm(s):
