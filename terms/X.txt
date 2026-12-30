@@ -1,0 +1,4 @@
+# Arabic AI Glossary — based on SDAIA's Data & AI Glossary (معجم البيانات والذكاء الاصطناعي — سدايا)
+# Format: English | abbreviation | Arabic term | Arabic definition | page
+
+Xception | - | إكسيبشن | معمارية شبكة عصبية ترشيحية تعتمد على طبقات ترشيحية قابلة للفصل عمقًا. | p.264

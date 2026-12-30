@@ -1,0 +1,5 @@
+# Arabic AI Glossary — based on SDAIA's Data & AI Glossary (معجم البيانات والذكاء الاصطناعي — سدايا)
+# Format: English | abbreviation | Arabic term | Arabic definition | page
+
+Jailbreaking | - | كسر القيود | التلاعب في نظام الذكاء الاصطناعي بمدخلات أو أوامر مُصمَّمة بعناية؛ لتجاوز آليات الأمان، أو القيود، أو الضوابط السلوكية المقصودة للنظام. | p.183
+JavaScript Object Notation (JSON) | JSON | صيغة جيسون | صيغة خفيفة لتبادل البيانات يمكن للإنسان قراءتها، وتُستخدم على نطاق واسع لهيكلة البيانات ونقلها بين الأنظمة. | p.183

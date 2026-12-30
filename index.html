@@ -39,6 +39,15 @@ h1 span{background:linear-gradient(transparent 58%,rgba(239,179,46,.55) 58%);pad
 .sub{color:var(--muted);margin-top:8px;font-size:17px}
 .note{display:flex;gap:10px;align-items:flex-start;margin-top:14px;background:var(--gray);border-radius:12px;padding:10px 14px;font-size:15px;color:var(--ink)}
 .note i{flex:none;width:4px;align-self:stretch;border-radius:2px;background:var(--red)}
+.claude{margin-top:16px;border:1.5px solid var(--line);border-radius:16px;padding:14px 16px}
+.claude .ct b{display:block;font-family:Cairo;font-weight:800;font-size:17px}
+.claude .ct span{font-size:14px;color:var(--muted)}
+.claude .cb{display:flex;gap:8px;margin-top:12px;flex-wrap:wrap}
+.btn{display:inline-flex;align-items:center;justify-content:center;height:44px;padding:0 18px;border-radius:12px;border:0;background:var(--teal);color:#fff;font:800 15px Cairo,sans-serif;cursor:pointer;text-decoration:none}
+.btn.ghost{background:#fff;color:var(--green);border:1.5px solid var(--line)}
+.btn.done{background:var(--green)}
+.claude .hint{margin-top:10px;font-size:13px;color:var(--muted);line-height:1.7}
+.claude .hint b{color:var(--ink)}
 .stats{display:grid;grid-template-columns:repeat(3,1fr);gap:10px;margin-top:20px}
 .stat{background:var(--gray);border-radius:14px;padding:12px 8px;text-align:center}
 .stat b{display:block;font-family:Cairo;font-weight:900;font-size:24px;line-height:1.2}
@@ -114,6 +123,40 @@ footer b{color:var(--ink)}
     <div class="stat"><b id="sAbbr">٢٢٠</b><span>اختصار</span></div>
     <div class="stat"><b id="sXref">١٣١</b><span>إحالة</span></div>
   </div>
+  <section class="claude">
+    <div class="ct"><b>استخدموا المعجم مع Claude</b><span>مهارة (Skill) تخلّي Claude يكتب كل مصطلح بمسمّاه المعتمد.</span></div>
+    <div class="cb"><button class="btn" id="copySkill" type="button">نسخ المهارة</button><a class="btn ghost" href="arabic-ai-glossary-skill.zip" download>تحميل الملف (ZIP)</a></div>
+    <p class="hint"><b>من الجوال:</b> انسخوا المهارة، وأضيفوها في Claude كمهارة جديدة بلصق النص. <b>من الكمبيوتر:</b> حمّلوا الملف وارفعوه في إعدادات المهارات.</p>
+    <textarea id="skillText" hidden>---
+name: arabic-ai-glossary
+description: Use the Arabic names that SDAIA's Data &amp; AI Glossary gives to AI and data terms whenever writing, translating or reviewing Arabic content about AI, data or machine learning. Looks terms up in the online Arabic AI Glossary.
+---
+
+# Arabic AI Glossary (online)
+
+Arabic AI content should name each AI or data term the way SDAIA's Data &amp; AI Glossary (معجم البيانات والذكاء الاصطناعي) does. The glossary is online, split into small files by first letter.
+
+## Look up a term
+
+1. Take the term's English name (if the text only has the Arabic, work out the English term first).
+2. Fetch the file for its first letter: https://reemalyami.github.io/arabic-ai-glossary/terms/A.txt (replace A with the letter, A to Z).
+   For an abbreviation such as LLM or RAG, fetch https://reemalyami.github.io/arabic-ai-glossary/terms/abbreviations.txt first, then the full entry from its letter file.
+3. Each line reads: English | abbreviation | Arabic term | Arabic definition | page.
+
+## Use it
+
+- Write the Arabic term exactly as the glossary gives it.
+- If an entry says "see", use the term it points to.
+- On first mention write the Arabic, then the English in parentheses, e.g. «نموذج لغوي كبير (LLM)». After that, use the Arabic alone.
+- To explain a term to a general audience, start from the glossary's Arabic definition and simplify it.
+- If the term isn't in the glossary, say so, and call your own translation a suggestion, not the official name.
+- If you can't open web pages, say so and point the user to the search page: https://reemalyami.github.io/arabic-ai-glossary/
+
+## Source
+
+Based on SDAIA's Data &amp; AI Glossary, all rights reserved to SDAIA: https://sdaia.gov.sa/ar/MediaCenter/KnowledgeCenter/ResearchLibrary/SDAIAPublications15.pdf
+</textarea>
+  </section>
 </header>
 
 <div class="searchbar">
@@ -281,6 +324,14 @@ footer b{color:var(--ink)}
   more.addEventListener('click', () => { shown += PAGE; render(); });
 
   function setLetter(){ document.querySelectorAll('#letters button').forEach(b => b.classList.toggle('on', b.textContent === letter)); }
+
+  const cs = $('copySkill');
+  if (cs) cs.addEventListener('click', () => {
+    const t = $('skillText').value;
+    const ok = () => { cs.classList.add('done'); cs.textContent = 'انتسخت ✓'; setTimeout(() => { cs.classList.remove('done'); cs.textContent = 'نسخ المهارة'; }, 1800); };
+    const fallback = () => { const ta = $('skillText'); ta.hidden = false; ta.select(); try { document.execCommand('copy'); } catch(e){} ta.hidden = true; ok(); };
+    if (navigator.clipboard) navigator.clipboard.writeText(t).then(ok, fallback); else fallback();
+  });
 
   fetch('data/glossary.json').then(r => r.json()).then(d => {
     rows = d.rows;

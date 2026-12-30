@@ -1,0 +1,223 @@
+# Arabic AI Glossary — abbreviations (based on SDAIA's Data & AI Glossary)
+# Format: abbreviation | English | Arabic term | page — full entry in terms/<first letter of English>.txt
+
+A2A | Agent-to-Agent Protocol (A2A) | بروتوكول وكيل إلى وكيل | p.92
+AAAI | Association for the Advancement of Artificial Intelligence (AAAI) | جمعية النهوض بالذكاء الاصطناعي | p.101
+AdaBoost | Adaptive Boosting (AdaBoost) | تعزيز تَكَيُّفي | p.88
+ADAS | Advanced Driver Assistance Systems (ADAS) | أنظمة مساعدة السائق المتقدمة | p.89
+ADM | Application Data Management (ADM) | إدارة بيانات التطبيقات | p.96
+AgentOps | Agent Operations (AgentOps) | عمليات الوكلاء | p.91
+AGI | Artificial General Intelligence (AGI) | ذكاء عام اصطناعي | p.97
+AI | Artificial Intelligence (AI) | ذكاء اصطناعي | p.98
+AIaaS | Artificial Intelligence as a Service (AIaaS) | ذكاء اصطناعي كخدمة | p.98
+AIML | Artificial Intelligence Markup Language (AIML) | لغة ترميز الذكاء الاصطناعي | p.99
+AIOps | Artificial Intelligence Operations (AIOps) | ذكاء اصطناعي للعمليات | p.99
+AIS | Artificial Immune System (AIS) | نظام المناعة الاصطناعي | p.97
+ALP | Abductive Logic Programming (ALP) | برمجة منطقية استخلاصية | p.86
+AmI | Ambient Intelligence (AmI) | ذكاء محيطي | p.95
+ANFIS | Adaptive Neuro-Fuzzy Inference System (ANFIS) | نظام استنتاج عصبي-ضبابي تَّكَيُّفي | p.89
+ANI | Artificial Narrow Intelligence (ANI) | ذكاء ضيق اصطناعي | p.100
+ANN | Artificial Neural Network (ANN) | شبكة عصبية اصطناعية | p.100
+API | Application Programming Interface (API) | واجهة برمجة التطبيقات | p.97
+ASI | Artificial Superintelligence (ASI) | ذكاء اصطناعي خارق | p.100
+ASP | Answer Set Programming (ASP) | برمجة مجموعة الإجابات | p.96
+ASR | Automatic Speech Recognition (ASR) | تعرُّف تلقائي على الكلام | p.102
+AUC | Area under the ROC Curve (AUC) | مساحة تحت منحنى دقّة الأداء | p.97
+AutoML | Automated Machine Learning (AutoML) | تعلُّم الآلة المؤتمت | p.102
+Bagging | Bootstrap Aggregating (Bagging) | تجميع بوتستراب | p.109
+BDI | Belief-Desire-Intention Software Model (BDI) | نموذج برمجي للمعتقدات والرغبات والمقاصد | p.107
+BERT | Bidirectional Encoder Representations From Transformers (BERT) | تمثيلات الترميز الثنائية الاتجاه من المُحوِّلات (بيرت) | p.108
+BI | Behavior Informatics (BI) | معلوماتية السلوك | p.107
+BI | Conversational Business Intelligence (BI) | ذكاء أعمال تحاوري | p.124
+BLEU | Bilingual Evaluation Understudy (BLEU) | تقييم ثنائي اللغة | p.108
+BPTT | Backpropagation Through Time (BPTT) | انتشار عكسي عبر الزمن | p.105
+BT | Behavior Tree (BT) | شجرة السلوك | p.107
+CAC | Cross-Agent Communication (CAC) | تواصل بين الوكلاء | p.126
+CADe | Computer-Aided Detection (CADe) | اكتشاف بمساعدة الحاسب | p.120
+CapsNet | Capsule Neural Network (CapsNet) | شبكة عصبية كبسولية | p.111
+CBR | Case-Based Reasoning (CBR) | استدلال قائم على الحالة | p.111
+CDC | Change Data Capture (CDC) | التقاط تغيرات البيانات | p.113
+CI | Computational Intelligence (CI) | ذكاء حوسبي | p.119
+CLIP | Contrastive Language-Image Pretraining (CLIP) | تدريب سابق تبايني للنصوص والصور | p.123
+CNN | Convolutional Neural Network (CNN) | شبكة عصبية ترشيحية | p.125
+Cobot | Collaborative Robot (Cobot) | روبوت تعاوني | p.117
+CPU | Central Processing Unit (CPU) | وحدة المعالجة المركزية | p.112
+DaaP | Data as a Product (DaaP) | البيانات منتجًا | p.129
+DAI | Distributed Artificial Intelligence (DAI) | ذكاء اصطناعي موزَّع | p.148
+DataOps | Data Operations (DataOps) | عمليات البيانات | p.135
+DBA | Database Administrator (DBA) | مدير قاعدة البيانات | p.141
+DBaaS | Database as a Service (DBaaS) | قاعدة البيانات كخدمة | p.141
+DDDM | Data-Driven Decision-Making (DDDM) | اتخاذ قرار مبني على البيانات | p.140
+DDP | Distributed Data Processing (DDP) | معالجة البيانات الموزَّعة | p.148
+DeAI | Decentralized Artificial Intelligence (DeAI) | ذكاء اصطناعي لا مركزي | p.142
+DFS | Distributed File System (DFS) | نظام الملفات الموزَّع | p.149
+DIDM | Data-Informed Decision-Making (DIDM) | اتخاذ قرار مستند إلى البيانات | p.140
+DNN | Deconvolutional Neural Network (DNN) | شبكة عصبية ترشيحية عكسية | p.143
+DNN | Deep Neural Network (DNN) | شبكة عصبية عميقة | p.144
+DPO | Direct Preference Optimization (DPO) | تحسين التفضيل المباشر | p.147
+DQN | Deep Q-Network (DQN) | شبكة كيو العميقة | p.144
+DRE | Data Reliability Engineering (DRE) | هندسة موثوقية البيانات | p.137
+DSP | Digital Signal Processing (DSP) | معالجة الإشارات الرقمية | p.147
+DSS | Decision Support System (DSS) | نظام دعم القرار | p.142
+DVC | Dataset Version Control (DVC) | تَحَكُّم في إصدارات مجموعات البيانات | p.142
+EA | Evolutionary Algorithm (EA) | خوارزمية تطورية | p.156
+EDA | Exploratory Data Analysis (EDA) | تحليل البيانات الاستكشافي | p.158
+EDD | Evaluation-Driven Development (EDD) | تطوير مبني على التقييم | p.156
+EMD | Earth Mover's Distance (EMD) | مسافة نقل التوزيع | p.151
+ERM | Empirical Risk Minimization (ERM) | تقليل المخاطر التجريبي | p.154
+ESN | Echo State Network (ESN) | شبكة حالة الصدى | p.151
+ESP | Event Stream Processing (ESP) | معالجة تدفق الأحداث | p.156
+ETL | Extract, Transform and Load (ETL) | استخراج وتحويل وتحميل | p.158
+FAI | Friendly Artificial Intelligence (FAI) | ذكاء اصطناعي ودِّي | p.164
+FFT | Fast-and-Frugal Tree (FFT) | شجرة سريعة ومقتصدة | p.159
+FID | Fréchet Inception Distance (FID) | مسافة بداية فريشيه | p.164
+FN | False Negative (FN) | تصنيف سلبي خاطئ | p.159
+FNR | False Negative Rate (FNR) | معدل سلبي خاطئ | p.159
+FP | False Positive (FP) | تصنيف إيجابي خاطئ | p.159
+FPR | False Positive Rate (FPR) | معدل إيجابي خاطئ | p.159
+GAM | Generalized Additive Model (GAM) | نموذج إضافي مُعمَّم | p.166
+GAN | Generative Adversarial Network (GAN) | شبكة توليدية تنافسية | p.167
+GDB | Graph Database (GDB) | قاعدة بيانات شبكية | p.170
+GeLU | Gaussian Error Linear Unit (GeLU) | وحدة الخطأ الخطي الجاوسي (جيلو) | p.166
+GenAI | Edge Generative Artificial Intelligence (GenAI) | ذكاء اصطناعي توليدي طرفي | p.152
+GenAI | Generative Artificial Intelligence (GenAI) | ذكاء اصطناعي توليدي | p.167
+GenAIOps | Generative Artificial Intelligence Operations (GenAIOps) | عمليات الذكاء الاصطناعي التوليدي | p.167
+GLM | Generalized Linear Model (GLM) | نموذج خطي مُعمَّم | p.166
+GNN | Graph Neural Network (GNN) | شبكة عصبية شبكية | p.170
+GPT | Generative Pre-Trained Transformer (GPT) | مُحوِّل توليدي مُدرَّب سابقًا (جي بي تي) | p.168
+GPU | Graphics Processing Unit (GPU) | وحدة معالجة الرسوميات | p.171
+GraphRAG | Graph Retrieval-Augmented Generation (GraphRAG) | توليد مُعَزَّز بالاسترجاع الشبكي | p.170
+GRU | Gated Recurrent Unit (GRU) | وحدة بوابة تكرارية | p.165
+GSO | Glowworm Swarm Optimization (GSO) | تحسين سرب الدودة المضيئة | p.168
+HAR | Human Activity Recognition (HAR) | تعرُّف على النشاط البشري | p.173
+HCI | Human-Computer Interaction (HCI) | تفاعل بين الإنسان والحاسب | p.174
+HDFS | Hadoop Distributed File System (HDFS) | نظام هدوب للملفات الموزَّعة | p.172
+HITL | Human-in-the-Loop (HITL) | إنسان في الحلقة | p.174
+HRI | Human-Robot Interaction (HRI) | تفاعل بين الإنسان والروبوت | p.174
+HyDE | Hypothetical Document Embeddings (HyDE) | تضمين المستندات الافتراضي | p.176
+IA | Intelligence Amplification (IA) | تضخيم الذكاء | p.181
+IA | Intelligent Agent (IA) | وكيل ذكي | p.181
+IDP | Intelligent Document Processing (IDP) | معالجة ذكية للوثائق | p.181
+IMDB | In-Memory Database (IMDB) | قاعدة بيانات في الذاكرة | p.177
+IoT | Internet of Things (IoT) | إنترنت الأشياء | p.182
+IoU | Intersection over Union (IoU) | تقاطع على الاتحاد | p.183
+JSON | JavaScript Object Notation (JSON) | صيغة جيسون | p.183
+KBS | Knowledge-Based System (KBS) | نظام قائم على قاعدة معرفة | p.186
+KNN | K-Nearest Neighbor (KNN) | خوارزمية أقرب الجيران | p.184
+KRR | Knowledge Representation and Reasoning (KRR) | تمثيل المعرفة والاستدلال | p.186
+KSVM | Kernel Support Vector Machine (KSVM) | آلة المُتَّجهات الداعمة باستخدام النواة | p.185
+LaMDA | Language Model For Dialogue Applications (LaMDA) | نموذج لغوي للتطبيقات الحوارية | p.188
+LangOps | Language Operations (LangOps) | عمليات لغوية | p.188
+LLM | Large Language Model (LLM) | نموذج لغوي كبير | p.188
+LLMOps | Large Language Model Operations (LLMOps) | عمليات النماذج اللغوية الكبيرة | p.188
+LOOCV | Leave-One-Out Cross-Validation (LOOCV) | تحقق تقاطعي عن طريق عزل نقطة | p.189
+LoRA | Low Rank Adaptation (LoRA) | تَكَيُّف منخفض الرتبة | p.192
+LSE | Least Square Error (LSE) | خطأ تربيعي أقل | p.189
+LSTM | Long Short-Term Memory (LSTM) | ذاكرة قصيرة المدى مُطَوَّلة | p.191
+LWR | Locally Weighted Regression (LWR) | انحدار موزون محليًّا | p.190
+MAE | Mean Absolute Error (MAE) | متوسط الخطأ المطلق | p.196
+MAS | Multi-Agent System (MAS) | نظام متعدد الوكلاء | p.202
+MCP | Model Context Protocol (MCP) | بروتوكول سياق النموذج | p.199
+MCTS | Monte Carlo Tree Search (MCTS) | بحث مونت كارلو الشجري | p.202
+MDM | Master Data Management (MDM) | إدارة البيانات الرئيسة | p.195
+MDP | Markov Decision Process (MDP) | عملية قرار ماركوف | p.194
+METEOR | Metric for Evaluation of Translation with Explicit Ordering (METEOR) | مقياس ميتيور | p.197
+ML | Machine Learning (ML) | تعلُّم الآلة | p.193
+MLE | Maximum Likelihood Estimation (MLE) | تقدير الأرجحية الأعلى | p.196
+MLOps | Machine Learning Operations (MLOps) | عمليات تعلُّم الآلة | p.193
+MMR | Maximal Marginal Relevance (MMR) | أهمية هامشية قصوى | p.195
+MoE | Mixture of Experts (MoE) | خليط من الخبراء | p.198
+MPT | Multitask Prompt Tuning (MPT) | ضبط الأوامر المتعددة المهام | p.204
+MSE | Mean Squared Error (MSE) | متوسط الخطأ التربيعي | p.196
+NAI | Narrow Artificial Intelligence (NAI) | ذكاء اصطناعي ضيق | p.205
+NER | Named-Entity Recognition (NER) | تعرُّف على الكيانات المُسمّاة | p.205
+NLG | Natural Language Generation (NLG) | توليد اللغات الطبيعية | p.205
+NLP | Natural Language Processing (NLP) | معالجة اللغات الطبيعية | p.205
+NLQ | Natural Language Query (NLQ) | استعلام باللغة الطبيعية | p.205
+NLU | Natural Language Understanding (NLU) | فهم اللغات الطبيعية | p.205
+NMS | Non-Maximum Suppression (NMS) | إزالة غير الأكبر | p.207
+NMT | Neural Machine Translation (NMT) | ترجمة الآلة العصبية | p.206
+NN | Neural Network (NN) | شبكة عصبية | p.206
+NPU | Neural Processing Unit (NPU) | وحدة معالجة عصبية | p.206
+NPV | Negative Predictive Value (NPV) | قيمة تنبؤية سلبية | p.206
+NTM | Neural Turing Machine (NTM) | آلة تورينج العصبية | p.206
+OCR | Optical Character Recognition (OCR) | تعرُّف آلي على الحروف | p.212
+ODB | Operational Database (ODB) | قاعدة بيانات تشغيلية | p.212
+or Data Set | Dataset (or Data Set) | مجموعة البيانات | p.141
+or Data Type | Datatype (or Data Type) | نوع البيانات | p.142
+or F1-Score | F-Score (or F1-Score) | مقياس إف (أو مقياس إف 1) | p.158
+or Heteronomous | Heteronomy (or Heteronomous) | تحكم غير ذاتي (أو غير ذاتي) | p.172
+or Input | Input Data (or Input) | بيانات مُدْخَلة (أو مُدْخَلات) | p.180
+or Noisy Data | Noise (or Noisy Data) | تشويش (أو بيانات مشوِّشة) | p.207
+Or Output | Output Data (Or Output) | بيانات مُخرَجة (أو مخرجات) | p.213
+or Targeted Ads | Targeted Advertising (or Targeted Ads) | إعلان موجَّه | p.251
+or Timestamp | Time Stamp (or Timestamp) | ختم زمني | p.254
+OSS | Open-Source Software (OSS) | برمجيات مفتوحة المصدر | p.212
+PCA | Principal Component Analysis (PCA) | تحليل المُكوِّن الرئيس | p.220
+PEFT | Parameter Efficient Fine-Tuning (PEFT) | ضبط دقيق فاعل للمُعامِلات | p.214
+PLM | Pre-Trained Language Model (PLM) | نموذج لغوي مُدرَّب سابقًا | p.218
+POMDP | Partially Observable Markov Decision Process (POMDP) | عملية قرار ماركوف الملاحظة جزئيًّا | p.215
+PPO | Proximal Policy Optimization (PPO) | تحسين السياسة الأقرب | p.223
+PPV | Positive Predictive Value (PPV) | قيمة تنبؤية إيجابية | p.217
+PR AUC | Precision-Recall Area Under Curve (PR AUC) | مساحة تحت منحنى الإحكام-الاستدعاء | p.218
+PS | Parameter Server (PS) | خادم المُعامِلات | p.215
+PSO | Particle Swarm Optimization (PSO) | تحسين سرب الجسيمات | p.215
+QA | Question Answering (QA) | إجابة الأسئلة | p.226
+RAG | Agentic Retrieval-Augmented Generation (RAG) | توليد معزز بالاسترجاع التوكيلي | p.93
+RAG | Retrieval-Augmented Generation (RAG) | توليد مُعَزَّز بالاسترجاع | p.232
+RBF | Radial Basis Function (RBF) | دالة القاعدة الشعاعية | p.226
+RBFN | Radial Basis Function Network (RBFN) | شبكة دالة القاعدة الشعاعية | p.226
+RBM | Restricted Boltzmann Machine (RBM) | آلة بولتزمان المقيدة | p.232
+RC | Reservoir Computing (RC) | حوسبة المكامن | p.231
+RDA | Robotic Desktop Automation (RDA) | أتمتة روبوتية لسطح المكتب | p.233
+RDF | Resource Description Framework (RDF) | إطار وصف الموارد | p.231
+ReAct | Reasoning and Acting (ReAct) | استدلال وتصرف | p.227
+ReLU | Rectified Linear Unit (ReLU) | وحدة خطية مصححة (ريلو) | p.229
+RL | Reinforcement Learning (RL) | تعلُّم تعزيزي | p.230
+RLHF | Reinforcement Learning From Human Feedback (RLHF) | تعلُّم تعزيزي بالتغذية الراجعة البشرية | p.230
+RML | Relational Machine Learning (RML) | تعلُّم الآلة العلائقي | p.230
+RMSD | Root Mean Square Deviation (RMSD) | جذر متوسط الانحراف التربيعي | p.234
+RMSE | Root Mean Squared Error (RMSE) | جذر متوسط الخطأ التربيعي | p.234
+RNN | Recurrent Neural Network (RNN) | شبكة عصبية تكرارية | p.229
+RoPE | Rotary Position Embedding (RoPE) | تضمين موضعي دوراني | p.234
+ROUGE | Recall-Oriented Understudy for Gisting Evaluation (ROUGE) | مقياس روج | p.228
+RPA | Robotic Process Automation (RPA) | أتمتة العمليات الروبوتية | p.234
+RSS | Residual Sum of Squares (RSS) | مجموع المربعات المتبقية | p.231
+SDK | Software Development Kit (SDK) | أدوات تطوير البرمجيات | p.243
+sepCNN | Depthwise Separable Convolutional Neural Network (sepCNN) | شبكة عصبية ترشيحية قابلة للفصل عمقًا | p.145
+Seq2Seq | Sequence-To-Sequence (Seq2Seq) | تحويل تسلسل إلى تسلسل | p.241
+SFT | Supervised Fine-Tuning (SFT) | ضبط دقيق موجَّه | p.249
+SGD | Mini-Batch Stochastic Gradient Descent (SGD) | نزول تدرجي عشوائي بحُزَم صغيرة | p.197
+SGD | Stochastic Gradient Descent (SGD) | نزول تدرجي عشوائي | p.248
+SI | Swarm Intelligence (SI) | ذكاء السرب | p.250
+SLM | Small Language Model (SLM) | نموذج لغوي صغير | p.243
+SNN | Spiking Neural Network (SNN) | شبكة عصبية نبضية | p.246
+SO | Stochastic Optimization (SO) | تحسين عشوائي | p.248
+SPARQL | SPARQL Protocol and RDF Query Language (SPARQL) | سباركل | p.244
+SQL | Structured Query Language (SQL) | لغة الاستعلام المهيكلة | p.248
+SRL | Statistical Relational Learning (SRL) | تعلُّم علائقي إحصائي | p.247
+SRM | Structural Risk Minimization (SRM) | تقليل المخاطر الهيكلي | p.248
+SSM | State Space Model (SSM) | نموذج فضاء الحالة | p.246
+SSR | Sum of Squared Residuals (SSR) | مجموع المتبقيات المربعة | p.249
+STT | Speech-to-Text (STT) | تحويل الكلام إلى نص | p.245
+SVM | Support Vector Machine (SVM) | آلة المُتَّجهات الداعمة | p.249
+TF-IDF | Term Frequency-Inverse Document Frequency (TF-IDF) | تكرار المصطلح ومعكوس تكرار المستند | p.252
+TinyML | Tiny Machine Learning (TinyML) | تعلُّم الآلة المُصغَّر | p.254
+TN | True Negative (TN) | تصنيف سلبي صحيح | p.258
+TNR | True Negative Rate (TNR) | معدل سلبي صحيح | p.258
+TNT | Tensor Network Theory (TNT) | نظرية شبكة تينسر | p.252
+ToT | Tree of Thoughts (ToT) | شجرة الأفكار | p.257
+TP | True Positive (TP) | تصنيف إيجابي صحيح | p.258
+TPR | True Positive Rate (TPR) | معدل إيجابي صحيح | p.258
+TPU | Tensor Processing Unit (TPU) | وحدة معالجة تينسر | p.252
+TTS | Text-to-Speech (TTS) | تحويل النص إلى كلام | p.253
+UFAI | Unfriendly Artificial Intelligence (UFAI) | ذكاء اصطناعي ضار | p.259
+ViT | Vision Transformer (ViT) | مُحوِّل رؤية | p.262
+VLM | Vision Language Model (VLM) | نموذج رؤية لغوي | p.262
+VPU | Vision Processing Unit (VPU) | وحدة معالجة الرؤية | p.262
+VQA | Visual Question Answering (VQA) | إجابة الأسئلة المرئية | p.262
+WALS | Weighted Alternating Least Squares (WALS) | مربعات صغرى موزونة تناوبيًّا | p.264
+XAI | Explainable Artificial Intelligence (XAI) | ذكاء اصطناعي قابل للتفسير | p.157
+ZDR | Zero Data Retention (ZDR) | عدم الاحتفاظ بالبيانات | p.264
+Zero-ETL | Zero Extract, Transform, and Load (Zero-ETL) | تكامل دون استخراج وتحويل وتحميل | p.265
+ZSL | Zero-Shot Learning (ZSL) | تعلُّم بدون أمثلة | p.265

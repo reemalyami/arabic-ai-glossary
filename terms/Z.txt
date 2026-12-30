@@ -1,0 +1,7 @@
+# Arabic AI Glossary — based on SDAIA's Data & AI Glossary (معجم البيانات والذكاء الاصطناعي — سدايا)
+# Format: English | abbreviation | Arabic term | Arabic definition | page
+
+Zero Data Retention (ZDR) | ZDR | عدم الاحتفاظ بالبيانات | مبدأ وممارسة عدم تخزين أي بيانات خارج نطاق الغرض المباشر منها. | p.264
+Zero Extract, Transform, and Load (Zero-ETL) | Zero-ETL | تكامل دون استخراج وتحويل وتحميل | طريقة لتكامل البيانات، تتيح مشاركة البيانات ومزامنتها بين الأنظمة، دون الحاجة إلى بناء مسارات تقليدية للاستخراج والتحويل والتحميل وإدارتها. | p.265
+Zero-Shot Learning (ZSL) | ZSL | تعلُّم بدون أمثلة | طريقة لتمكين النموذج من التعرُّف على الأصناف التي لم يسبق رؤيتها أثناء التدريب. | p.265
+Zero-Shot Prompting | - | أوامر بدون أمثلة | → انظر/see: Direct Prompting (أوامر مباشرة) | p.265
