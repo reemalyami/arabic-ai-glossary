@@ -278,7 +278,7 @@ Made by Reem Alyami · إعداد: ريم اليامي (@curiousreem) · https:/
     h += '</div><button class="copy" data-copy="' + esc(ar) + '" aria-label="انسخ المسمّى العربي">نسخ</button></div>';
     if (seeEn){
       const tE = seeEn.split('; '), tA = (seeAr || '').split('; ');
-      h += '<div class="xref"><span class="lbl">المسمّى المعتمد:</span>' + tE.map((t, k) => '<button data-go="' + esc(t) + '">' + esc(tA[k] || t) + '</button>').join('') + '</div>';
+      h += '<div class="xref"><span class="lbl">يُعرَّف في المعجم تحت:</span>' + tE.map((t, k) => '<button data-go="' + esc(t) + '">' + esc(tA[k] || t) + '</button>').join('') + '</div>';
     } else {
       h += '<p class="def">' + esc(arDef) + '</p>';
       h += '<button class="more" data-en="' + i + '">التعريف بالإنجليزي</button>';
