@@ -1,6 +1,6 @@
 ---
 name: arabic-ai-glossary
-description: Use the Arabic names that SDAIA's Data & AI Glossary gives to AI and data terms whenever writing, translating or reviewing Arabic content about AI, data or machine learning. Looks terms up in the online Arabic AI Glossary.
+description: Use the Arabic names that SDAIA's Data & AI Glossary gives to AI and data terms whenever writing, translating or reviewing Arabic content about AI, data or machine learning. Looks terms up in the online Arabic AI Glossary. Made by Reem Alyami (@curiousreem).
 ---
 
 # Arabic AI Glossary (online)
@@ -26,3 +26,5 @@ Arabic AI content should name each AI or data term the way SDAIA's Data & AI Glo
 ## Source
 
 Based on SDAIA's Data & AI Glossary, all rights reserved to SDAIA: https://sdaia.gov.sa/ar/MediaCenter/KnowledgeCenter/ResearchLibrary/SDAIAPublications15.pdf
+
+Made by Reem Alyami · إعداد: ريم اليامي (@curiousreem) · https://reemalyami.github.io/arabic-ai-glossary/

@@ -1,6 +1,6 @@
 ---
 name: arabic-ai-glossary
-description: Use the Arabic names for AI and data terms from SDAIA's published Data & AI Glossary (1,440 terms) whenever writing, translating, summarizing or reviewing Arabic content about AI, data or machine learning — posts, scripts, slides, articles, captions.
+description: Use the Arabic names for AI and data terms from SDAIA's published Data & AI Glossary (1,440 terms) whenever writing, translating, summarizing or reviewing Arabic content about AI, data or machine learning — posts, scripts, slides, articles, captions. Made by Reem Alyami (@curiousreem).
 ---
 
 # Arabic AI Glossary
@@ -38,3 +38,5 @@ Any time Arabic text names an AI, data or ML concept, such as Prompt, LLM, fine-
 Based on SDAIA's Data & AI Glossary (معجم البيانات والذكاء الاصطناعي), third edition. All rights belong to SDAIA: https://sdaia.gov.sa/ar/MediaCenter/KnowledgeCenter/ResearchLibrary/SDAIAPublications15.pdf
 
 When content relies heavily on the glossary, credit it: «المصدر: معجم البيانات والذكاء الاصطناعي — سدايا».
+
+Made by Reem Alyami · إعداد: ريم اليامي (@curiousreem) · https://reemalyami.github.io/arabic-ai-glossary/
