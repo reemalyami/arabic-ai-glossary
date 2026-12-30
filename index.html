@@ -125,7 +125,7 @@ footer b{color:var(--ink)}
   </div>
   <section class="claude">
     <div class="ct"><b>استخدموا المعجم مع Claude</b><span>مهارة (Skill) تخلّي Claude يكتب كل مصطلح بمسمّاه المعتمد.</span></div>
-    <div class="cb"><button class="btn" id="copySkill" type="button">نسخ المهارة</button><a class="btn ghost" href="arabic-ai-glossary-skill.zip" download>تحميل الملف (ZIP)</a></div>
+    <div class="cb"><button class="btn" id="copySkill" type="button">نسخ المهارة</button><a class="btn ghost" href="arabic-ai-glossary-skill.zip" download data-goatcounter-click="skill-download" data-goatcounter-title="تحميل المهارة (ZIP)">تحميل الملف (ZIP)</a></div>
     <p class="hint"><b>من الجوال:</b> انسخوا المهارة، وأضيفوها في Claude كمهارة جديدة بلصق النص. <b>من الكمبيوتر:</b> حمّلوا الملف وارفعوه في إعدادات المهارات.</p>
     <textarea id="skillText" hidden>---
 name: arabic-ai-glossary
@@ -182,6 +182,7 @@ Made by Reem Alyami · إعداد: ريم اليامي (@curiousreem) · https:/
 
 <footer>
   <p><b>المصدر والحقوق:</b> مبني على «معجم البيانات والذكاء الاصطناعي» الصادر عن الهيئة السعودية للبيانات والذكاء الاصطناعي (سدايا)، وكل الحقوق محفوظة لها. رقم الصفحة في كل مصطلح يدلّكم على مكانه في المعجم.</p>
+  <p>تحسب الصفحة عدد الزيارات والكلمات المبحوث عنها دون ملفات تعريف (كوكيز) ودون جمع بيانات شخصية.</p>
   <p><a href="https://sdaia.gov.sa/ar/MediaCenter/KnowledgeCenter/ResearchLibrary/SDAIAPublications15.pdf" target="_blank" rel="noopener">رابط معجم سدايا</a></p>
   <p>تستخدمون Claude؟ في <a href="https://github.com/" id="repoLink" target="_blank" rel="noopener">صفحة المشروع على GitHub</a> مهارة (Skill) تخلّي Claude يستخدم هذي المسمّيات تلقائيًا وهو يكتب محتوى عربي.</p>
 </footer>
@@ -212,6 +213,17 @@ Made by Reem Alyami · إعداد: ريم اليامي (@curiousreem) · https:/
   const toks = s => s.split(' ').filter(Boolean).map(w => w.length > 3 && w.startsWith('ال') ? w.slice(2) : w);
   function allTok(qt, ft){ return qt.length && qt.every(a => ft.some(b => b.startsWith(a))); }
   const base = r => r[1] ? r[0].replace(new RegExp('\\s*\\(' + r[1].replace(/[.*+?^${}()|[\]\\]/g,'\\$&') + '\\)\\s*$'), '') : r[0];
+  const gc = (path, title) => { try { if (window.goatcounter && window.goatcounter.count) window.goatcounter.count({ path: path, title: title || path, event: true }); } catch(e){} };
+  const sentQ = new Set(); let qt;
+  function trackSearch(){
+    clearTimeout(qt);
+    qt = setTimeout(() => {
+      const raw = q.value.trim().toLowerCase().slice(0, 60);
+      if (raw.length < 2 || sentQ.has(raw)) return;
+      sentQ.add(raw);
+      gc((current.length ? 'search/' : 'search-miss/') + raw, raw);
+    }, 1500);
+  }
   const esc = s => String(s).replace(/[&<>"]/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));
 
   function score(r, i, n){
@@ -248,6 +260,7 @@ Made by Reem Alyami · إعداد: ريم اليامي (@curiousreem) · https:/
     current = res.map(x => x[1]);
     shown = PAGE;
     render();
+    if (q.value) trackSearch();
     try{
       const u = new URL(location.href);
       if (q.value) u.searchParams.set('q', q.value); else u.searchParams.delete('q');
@@ -293,6 +306,7 @@ Made by Reem Alyami · إعداد: ريم اليامي (@curiousreem) · https:/
     const c = e.target.closest('[data-copy]');
     if (c){
       const t = c.getAttribute('data-copy');
+      gc('term-copy/' + t, t);
       const done = () => { c.classList.add('done'); c.textContent = 'تم'; toast(); setTimeout(() => { c.classList.remove('done'); c.textContent = 'نسخ'; }, 1400); };
       if (navigator.clipboard) navigator.clipboard.writeText(t).then(done, done); else done();
       return;
@@ -330,6 +344,7 @@ Made by Reem Alyami · إعداد: ريم اليامي (@curiousreem) · https:/
   const cs = $('copySkill');
   if (cs) cs.addEventListener('click', () => {
     const t = $('skillText').value;
+    gc('skill-copy', 'نسخ المهارة');
     const ok = () => { cs.classList.add('done'); cs.textContent = 'انتسخت ✓'; setTimeout(() => { cs.classList.remove('done'); cs.textContent = 'نسخ المهارة'; }, 1800); };
     const fallback = () => { const ta = $('skillText'); ta.hidden = false; ta.select(); try { document.execCommand('copy'); } catch(e){} ta.hidden = true; ok(); };
     if (navigator.clipboard) navigator.clipboard.writeText(t).then(ok, fallback); else fallback();
@@ -355,5 +370,6 @@ Made by Reem Alyami · إعداد: ريم اليامي (@curiousreem) · https:/
   });
 })();
 </script>
+<script data-goatcounter="https://curiousreem.goatcounter.com/count" async src="//gc.zgo.at/count.js"></script>
 </body>
 </html>
