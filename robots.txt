@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://reemalyami.github.io/arabic-ai-glossary/sitemap.xml

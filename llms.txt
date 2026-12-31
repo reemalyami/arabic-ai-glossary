@@ -1,0 +1,18 @@
+# المعجم العربي للذكاء الاصطناعي · Arabic AI Glossary
+
+> The Arabic names and definitions of 1440 data and AI terms, based on SDAIA's Data & AI Glossary (معجم البيانات والذكاء الاصطناعي, Saudi Data & AI Authority). Use it to find the standard Arabic name for an AI term, e.g. Prompt = أمر, Large Language Model (LLM) = نموذج لغوي كبير.
+
+Prepared by Reem Alyami (@curiousreem). Glossary content: all rights reserved to SDAIA. Source PDF: https://sdaia.gov.sa/ar/MediaCenter/KnowledgeCenter/ResearchLibrary/SDAIAPublications15.pdf
+
+## Data
+
+- [Plain-text files by first letter](https://reemalyami.github.io/arabic-ai-glossary/terms/A.txt): one line per term — English | abbreviation | Arabic | Arabic definition | page. Replace A with any letter A–Z.
+- [Abbreviations](https://reemalyami.github.io/arabic-ai-glossary/terms/abbreviations.txt): e.g. LLM, RAG, ML.
+- [Full data as JSON](https://reemalyami.github.io/arabic-ai-glossary/data/glossary.json) and [CSV](https://reemalyami.github.io/arabic-ai-glossary/data/glossary.csv)
+
+## Pages
+
+- [Search page](https://reemalyami.github.io/arabic-ai-glossary/): search in English or Arabic; `?q=<term>` links straight to results.
+- One page per term at https://reemalyami.github.io/arabic-ai-glossary/terms/<english-term-slug>/, e.g. [Prompt](https://reemalyami.github.io/arabic-ai-glossary/terms/prompt/)
+- [Browse by letter](https://reemalyami.github.io/arabic-ai-glossary/letters/a/)
+- [Claude skill (GitHub)](https://github.com/reemalyami/arabic-ai-glossary)
