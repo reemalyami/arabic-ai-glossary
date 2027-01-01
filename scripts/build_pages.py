@@ -135,7 +135,7 @@ FOOT = """
   <button type="submit">بحث</button>
 </form>
 <footer>
-  <p>مبني على «<a href="{pdf}" target="_blank" rel="noopener">معجم البيانات والذكاء الاصطناعي</a>» الصادر عن الهيئة السعودية للبيانات والذكاء الاصطناعي (سدايا)، وكل الحقوق محفوظة لها.</p>
+  <p>مبني على «<a href="{pdf}" target="_blank" rel="noopener">معجم البيانات والذكاء الاصطناعي</a>» (الطبعة الثالثة، ٢٠٢٦) الصادر عن الهيئة السعودية للبيانات والذكاء الاصطناعي (سدايا) بالتعاون مع مجمع الملك سلمان العالمي للغة العربية وشركاء آخرين، والحقوق محفوظة لأصحابها.</p>
   <p><a href="{rel}">المعجم العربي للذكاء الاصطناعي</a> · إعداد: ريم اليامي</p>
 </footer>
 </div>
@@ -289,7 +289,7 @@ def main():
 
 > The Arabic names and definitions of {len(rows)} data and AI terms, based on SDAIA's Data & AI Glossary (معجم البيانات والذكاء الاصطناعي, Saudi Data & AI Authority). Use it to find the standard Arabic name for an AI term, e.g. Prompt = أمر, Large Language Model (LLM) = نموذج لغوي كبير.
 
-Prepared by Reem Alyami (@curiousreem). Glossary content: all rights reserved to SDAIA. Source PDF: {SDAIA_PDF}
+Prepared by Reem Alyami (@curiousreem). Source: third edition (2026) of the glossary, published by SDAIA in collaboration with the King Salman Global Academy for Arabic Language and other partners; all rights reserved to them. Source PDF: {SDAIA_PDF}
 
 ## Data
 
